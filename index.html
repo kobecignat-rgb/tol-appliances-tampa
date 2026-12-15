@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Subzero Appliance Service Florida — Landing Page</title>
+<meta name="description" content="Independent Sub-Zero, Wolf, Viking, Miele & Thermador repair in Tampa Bay. Same-day or next-day. Price approved before any work. 90-day labor warranty. High-end appliances only.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="topbar">
+<div><span class="dot"></span>Answered 24/7 · same/next day</div>
+<div>Serving <b>Tampa Bay, FL</b></div>
+</div>
+
+<header class="site">
+<a class="logo" href="index.html">
+<span class="mark">+</span>
+<span>Subzero <span class="brand">Appliance Service</span><small>High-End Appliance Repair · Tampa Bay</small></span>
+</a>
+<nav class="main">
+<a href="index.html#services">Services</a>
+<a href="index.html#brands">Brands</a>
+<a href="works.html">Our Work</a>
+<a href="index.html#areas">Service Area</a>
+<a href="contacts.html">Contacts</a>
+<a href="index.html#faq">FAQ</a>
+</nav>
+<div class="header-actions">
+<a class="btn btn-blue" href="#contact">📋 Request a visit</a>
+<a class="phone-link" href="tel:+18336661996">
+<span class="label">Answered 24/7</span>
+<span class="num">(833) 666-1996</span>
+</a>
+</div>
+<button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+</header>
+
+<section class="hero" id="hero">
+<div class="container hero-grid">
+<div>
+<div class="badge"><span class="dot"></span>Answered 24/7 · same/next day</div>
+<h1>High-end appliance repair in Tampa Bay.<br>Fixed in your home, done right.</h1>
+<p class="hero-sub">Sub-Zero, Wolf, Viking, Miele and Thermador — and nothing else. We work exclusively on luxury, built-in and professional-grade appliances, so a specialist comes to you and you approve the exact price before any work begins.</p>
+<a class="btn btn-red btn-lg hero-call-btn" href="tel:+18336661996"><span>📞</span><span class="hero-call-text">Call now · Answered 24/7<br><b>(833) 666-1996</b></span></a>
+<div class="trust-row">
+<span>🛡️ 90-day labor warranty</span>
+<span>✅ Genuine OEM parts</span>
+<span>☎️ Phone answered 24/7</span>
+</div>
+</div>
+<div class="booking-card" id="book">
+<div class="booking-tag">Diagnostic fee credited to your repair</div>
+<h3>Book a repair in Tampa Bay</h3>
+<p class="sec-sub" style="font-size:14px">Takes 60 seconds · a dispatcher calls you back</p>
+<div class="book-step" id="bookStep1">
+<p style="font-weight:800;margin-top:16px"><span class="step-num">1</span>What's broken?</p>
+<div class="pick-grid">
+<button type="button" data-issue="Fridge">🧊 Fridge</button>
+<button type="button" data-issue="Range">🔥 Range</button>
+<button type="button" data-issue="Wall oven">🍳 Wall oven</button>
+<button type="button" data-issue="Cooktop">🔘 Cooktop</button>
+<button type="button" data-issue="Wine">🍷 Wine</button>
+<button type="button" data-issue="Freezer">❄️ Freezer</button>
+<button type="button" data-issue="Ice maker">🧊 Ice maker</button>
+<button type="button" data-issue="Other">⋯ Other</button>
+</div>
+</div>
+<div class="book-step" id="bookStep2" style="display:none">
+<p style="font-weight:800;margin-top:16px"><span class="step-num">2</span>How soon?</p>
+<div class="pick-grid" style="grid-template-columns:1fr">
+<button type="button" data-urgency="ASAP today">🔥 ASAP — today if possible</button>
+<button type="button" data-urgency="Next day is fine">📅 Next day is fine</button>
+<button type="button" data-urgency="Just checking price">💬 Just checking price</button>
+</div>
+<button type="button" class="book-back" id="bookBack1">← Back</button>
+</div>
+<div class="book-step" id="bookStep3" style="display:none">
+<p style="font-weight:800;margin-top:16px"><span class="step-num">3</span><span id="bookIssueLabel">Your number</span></p>
+<form id="bookQuickForm" class="book-quick">
+<input type="tel" name="phone" placeholder="(813) 555-0123" pattern="^\(?\d{3}\)?[\s.\-]?\d{3}[\s.\-]?\d{4}$" title="US phone number, e.g. (813) 555-0123" required autofocus>
+<button class="btn btn-red btn-lg" type="submit" style="width:100%;justify-content:center">Get a callback</button>
+<button type="button" class="book-back" id="bookBack2">← Back</button>
+</form>
+</div>
+<div class="book-done" id="bookDone" style="display:none">
+<p style="font-weight:700;color:#16a34a;margin-top:16px">✓ Got it — a dispatcher will call you back shortly.</p>
+</div>
+<p class="foot-note">In-home repair · high-end brands only · Tampa Bay</p>
+</div>
+</div>
+</section>
+
+<div class="strip" id="strip">
+<div class="container">
+<span>Five luxury brands only</span>
+<span>Price approved first</span>
+<span>Diagnostic fee credited</span>
+<span>Genuine OEM parts</span>
+<span>High-end homes, done right</span>
+</div>
+</div>
+
+<section class="section" id="services">
+<div class="container">
+<div class="sec-head">
+<p class="eyebrow">Services in Tampa Bay</p>
+<h2>What needs fixing?</h2>
+<p class="sec-sub">Tap it. Same-day or next-day in most areas.</p>
+</div>
+<div class="cards">
+<div class="card">
+<div class="thumb"><img src="https://images.unsplash.com/photo-1642497590397-7f4384a19966?fm=jpg&q=70&w=600&auto=format&fit=crop" alt="Built-in refrigerator and freezer" loading="lazy"></div>
+<div class="body">
+<h3>Refrigerator &amp; freezer</h3>
+<div class="chip-row"><span class="chip">Warm, freezer hard-frozen</span><span class="chip">Frost</span><span class="chip">Ice maker</span></div>
+<span class="go">→</span>
+</div>
+</div>
+<div class="card">
+<div class="thumb"><img src="https://images.unsplash.com/photo-1728177196098-ef48bfb63832?fm=jpg&q=70&w=600&auto=format&fit=crop" alt="Built-in wine storage refrigerator" loading="lazy"></div>
+<div class="body">
+<h3>Wine storage</h3>
+<div class="chip-row"><span class="chip">One zone warm</span><span class="chip">Runs nonstop</span><span class="chip">Foggy glass</span></div>
+<span class="go">→</span>
+</div>
+</div>
+<div class="card">
+<div class="thumb"><img src="https://images.unsplash.com/photo-1623114112815-74a4b9fe505d?fm=jpg&q=70&w=600&auto=format&fit=crop" alt="Luxury range and rangetop" loading="lazy"></div>
+<div class="body">
+<h3>Range &amp; rangetop</h3>
+<div class="chip-row"><span class="chip">Clicks, won't light</span><span class="chip">Simmer goes out</span><span class="chip">Oven slow</span></div>
+<span class="go">→</span>
+</div>
+</div>
+<div class="card">
+<div class="thumb"><img src="https://images.unsplash.com/photo-1607324772107-8ad6740ca195?fm=jpg&q=70&w=600&auto=format&fit=crop" alt="Cooktop and induction stove" loading="lazy"></div>
+<div class="body">
+<h3>Cooktop &amp; induction</h3>
+<div class="chip-row"><span class="chip">Won't ignite</span><span class="chip">Zone fades</span><span class="chip">Error code</span></div>
+<span class="go">→</span>
+</div>
+</div>
+<div class="card">
+<div class="thumb"><img src="https://images.unsplash.com/photo-1556912173-3bb406ef7e77?fm=jpg&q=70&w=600&auto=format&fit=crop" alt="Built-in wall oven in luxury kitchen" loading="lazy"></div>
+<div class="body">
+<h3>Wall oven</h3>
+<div class="chip-row"><span class="chip">Uneven baking</span><span class="chip">Slow to heat</span><span class="chip">Door lock</span></div>
+<span class="go">→</span>
+</div>
+</div>
+<div class="card">
+<div class="thumb"><img src="https://images.unsplash.com/photo-1588416820614-f8d6ac6cea56?fm=jpg&q=70&w=600&auto=format&fit=crop" alt="Steam oven cooking" loading="lazy"></div>
+<div class="body">
+<h3>Steam oven</h3>
+<div class="chip-row"><span class="chip">Weak steam</span><span class="chip">Descale won't clear</span><span class="chip">Water fault</span></div>
+<span class="go">→</span>
+</div>
+</div>
+<div class="card">
+<div class="thumb"><img src="https://images.unsplash.com/photo-1590430752967-d0e116909be1?fm=jpg&q=70&w=600&auto=format&fit=crop" alt="Ice maker ice cubes" loading="lazy"></div>
+<div class="body">
+<h3>Ice maker</h3>
+<div class="chip-row"><span class="chip">No ice</span><span class="chip">Small cubes</span><span class="chip">Leaking</span></div>
+<span class="go">→</span>
+</div>
+</div>
+<div class="card">
+<div class="thumb thumb-icon"><svg viewBox="0 0 56 56" width="52" height="52" fill="none" stroke="var(--red)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="40" height="40" rx="3"/><circle cx="28" cy="31" r="11"/><circle cx="28" cy="31" r="5"/><line x1="16" y1="15" x2="20" y2="15"/><line x1="24" y1="15" x2="28" y2="15"/></svg></div>
+<div class="body">
+<h3>Washer &amp; dryer</h3>
+<div class="chip-row"><span class="chip">Stops mid-cycle</span><span class="chip">Won't drain</span><span class="chip">Towels stay damp</span></div>
+<span class="go">→</span>
+</div>
+</div>
+</div>
+<p class="foot-note">Also: outdoor grills, refrigerator &amp; freezer drawers. We don't repair dishwashers, coffee machines or mass-market brands — high-end only, by design.</p>
+</div>
+</section>
+
+<section class="photo-section has-photo" id="quality">
+<div class="photo-deco" aria-hidden="true">🧊 🔥 🍷</div>
+<div class="container">
+<div class="overlay">
+<p class="eyebrow">Built for high-end homes</p>
+<h2>We don't cut corners.<br>Your appliances shouldn't either.</h2>
+<p>A short brand list is deliberate: it means our technicians know every platform in depth, carry the parts that fail most often, and treat a $12,000 refrigerator the way it deserves to be treated.</p>
+<p style="font-weight:700">✓ Same-day or next-day in most areas &nbsp; ✓ 90-day labor warranty</p>
+<div class="cta-actions" style="justify-content:flex-start">
+<a class="btn btn-red" href="tel:+18336661996">📞 Call now — (833) 666-1996</a>
+<a class="btn btn-blue" href="#contact">📋 Request a visit</a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section" id="brands">
+<div class="container">
+<div class="sec-head">
+<p class="eyebrow">Brands we repair</p>
+<h2>Five luxury brands. Nothing else.</h2>
+<p class="sec-sub">We made a deliberate choice to specialize, not generalize. No mass-market brands, no dishwashers, no "we fix everything" — only the appliances that belong in a high-end kitchen.</p>
+</div>
+<div class="brand-bar">
+<div class="brand-tile"><div class="bn">Sub-Zero</div><div class="bt">Refrigeration &amp; wine</div></div>
+<div class="brand-tile"><div class="bn">Wolf</div><div class="bt">Ranges &amp; ovens</div></div>
+<div class="brand-tile"><div class="bn">Viking</div><div class="bt">Ranges &amp; ventilation</div></div>
+<div class="brand-tile"><div class="bn">Miele</div><div class="bt">Steam &amp; laundry</div></div>
+<div class="brand-tile"><div class="bn">Thermador</div><div class="bt">Cooktops &amp; ovens</div></div>
+</div>
+<div class="high-end-note"><span class="ic">💎</span> We work only with high-end, professional-grade appliances — if it isn't one of these five brands, we'll point you to someone who can help, no hard feelings.</div>
+</div>
+</section>
+
+<section class="section section--soft" id="compare">
+<div class="container">
+<div class="sec-head">
+<p class="eyebrow">The difference</p>
+<h2>Why Tampa Bay homeowners call us first</h2>
+</div>
+<div class="compare">
+<div class="compare-row head">
+<div></div>
+<div>✛ Subzero Appliance Service Florida</div>
+<div>Big service companies</div>
+</div>
+<div class="compare-row"><div>WHO COMES</div><div><span class="tick">✓</span> A specialist in five luxury brands</div><div><span class="cross">✕</span> Whoever is free that day</div></div>
+<div class="compare-row"><div>WHEN</div><div><span class="tick">✓</span> Same-day or next-day in most areas</div><div><span class="cross">✕</span> Often 1–2 weeks out</div></div>
+<div class="compare-row"><div>PRICE</div><div><span class="tick">✓</span> Exact price approved before work</div><div><span class="cross">✕</span> Often after the visit</div></div>
+<div class="compare-row"><div>DIAGNOSTIC FEE</div><div><span class="tick">✓</span> Credited to the repair</div><div><span class="cross">✕</span> Charged either way</div></div>
+<div class="compare-row"><div>PARTS</div><div><span class="tick">✓</span> Genuine OEM parts</div><div><span class="cross">✕</span> Whatever is in stock</div></div>
+</div>
+</div>
+</section>
+
+<section class="section" id="why">
+<div class="container">
+<div class="sec-head">
+<p class="eyebrow">Our promise</p>
+<h2>What you get. Every visit.</h2>
+<p class="sec-sub">Subzero Appliance Service Florida · independent · HQ Tampa, FL</p>
+<a class="btn btn-blue" href="#contact" style="margin-top:16px">📋 Request a visit</a>
+</div>
+<div class="promise-grid">
+<div class="promise-item"><div class="icn">⏱</div><div><h3>Same-day or next-day</h3><p>In most areas. You get an arrival window.</p></div></div>
+<div class="promise-item"><div class="icn">🔧</div><div><h3>Five luxury brands only</h3><p>Sub-Zero, Wolf, Viking, Miele, Thermador.</p></div></div>
+<div class="promise-item"><div class="icn">📋</div><div><h3>Price approved before any work</h3><p>One exact price. You say yes, then we start.</p></div></div>
+<div class="promise-item"><div class="icn">🏷️</div><div><h3>Diagnostic fee credited</h3><p>Go ahead with the repair and it counts toward it.</p></div></div>
+<div class="promise-item"><div class="icn">🛡️</div><div><h3>90-day labor warranty</h3><p>Same fault returns? We fix it, no labor charge.</p></div></div>
+<div class="promise-item"><div class="icn">✅</div><div><h3>Genuine OEM parts</h3><p>Common parts on the van. Ordered? Cost and timing first.</p></div></div>
+</div>
+</div>
+</section>
+
+<section class="section section--soft" id="how">
+<div class="container">
+<div class="sec-head">
+<p class="eyebrow">How it works</p>
+<h2>3 steps. No surprises.</h2>
+</div>
+<div class="steps">
+<div class="step"><span class="step-num">1</span><h3>Call or book online</h3><p>A dispatcher gives you an arrival window.</p></div>
+<div class="step"><span class="step-num">2</span><h3>We test, then quote</h3><p>One exact price. Nothing starts until you approve.</p></div>
+<div class="step"><span class="step-num">3</span><h3>We fix it and stand behind it</h3><p>90-day labor warranty. Genuine OEM parts.</p></div>
+</div>
+</div>
+</section>
+
+<section class="section" id="works">
+<div class="container">
+<div class="sec-head">
+<p class="eyebrow">Recent work</p>
+<h2>A few jobs we're proud of</h2>
+<p class="sec-sub">Every repair gets the same standard: an exact price, genuine parts, and a technician who knows the platform.</p>
+</div>
+<div class="works-grid">
+<div class="work-card">
+<div class="work-photo">🧊<span class="wb">Sub-Zero</span></div>
+<div class="body">
+<h3>Built-in fridge, warm compartment</h3>
+<p class="foot-note" style="margin-top:0">Sealed system fault traced and repaired same day — compressor and evaporator fan replaced with OEM parts.</p>
+<div class="meta"><span>Tampa, FL</span><span>Same-day</span></div>
+</div>
+</div>
+<div class="work-card">
+<div class="work-photo">🔥<span class="wb">Wolf</span></div>
+<div class="body">
+<h3>Range won't hold a simmer</h3>
+<p class="foot-note" style="margin-top:0">Igniter and valve assembly replaced; six-burner range back to spec, tested across every burner.</p>
+<div class="meta"><span>Clearwater, FL</span><span>Next-day</span></div>
+</div>
+</div>
+<div class="work-card">
+<div class="work-photo">🍳<span class="wb">Thermador</span></div>
+<div class="body">
+<h3>Wall oven uneven baking</h3>
+<p class="foot-note" style="margin-top:0">Heating element and control board diagnosed and replaced; calibration verified before sign-off.</p>
+<div class="meta"><span>St. Petersburg, FL</span><span>Same-day</span></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section section--soft" id="reviews">
+<div class="container">
+<div class="sec-head">
+<p class="eyebrow">Reviews</p>
+<h2>What Tampa Bay customers say</h2>
+<a class="google-rating" href="https://maps.app.goo.gl/Kj6hDr4c1b5yPon69" target="_blank" rel="noopener">
+<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#4285F4" d="M23.52 12.27c0-.85-.08-1.67-.22-2.45H12v4.64h6.47a5.53 5.53 0 0 1-2.4 3.63v3h3.88c2.27-2.09 3.57-5.17 3.57-8.82z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.95-2.9l-3.88-3.01c-1.08.72-2.46 1.15-4.07 1.15-3.13 0-5.78-2.11-6.73-4.96H1.26v3.11A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.27 14.28A7.2 7.2 0 0 1 4.89 12c0-.79.14-1.56.38-2.28V6.61H1.26A12 12 0 0 0 0 12c0 1.94.46 3.77 1.26 5.39l4.01-3.11z"/><path fill="#EA4335" d="M12 4.77c1.76 0 3.34.6 4.58 1.79l3.44-3.44C17.94 1.19 15.23 0 12 0A12 12 0 0 0 1.26 6.61l4.01 3.11C6.22 6.88 8.87 4.77 12 4.77z"/></svg>
+<span><b>4.3</b> ★★★★☆ <span class="rc">(43 Google reviews)</span></span>
+</a>
+</div>
+<div class="works-grid">
+<div class="work-card review-card">
+<div class="stars">★★★★★</div>
+<p>"Got here on time, quoted a fair price, and fixed it on the spot. Even cleaned behind my dryer. Really professional — I'll use them again."</p>
+<div class="meta"><span>Tifany H.</span><span>Google review</span></div>
+</div>
+<div class="work-card review-card">
+<div class="stars">★★★★★</div>
+<p>"Called when our dryer wouldn't work — they sent someone out the same day and resolved it within 15 minutes. Great service, polite and affordable."</p>
+<div class="meta"><span>Ianna W.</span><span>Google review</span></div>
+</div>
+<div class="work-card review-card">
+<div class="stars">★★★★★</div>
+<p>"Arrived when scheduled, clean and professional. Explained the problem, offered options, and only charged the service-call deposit."</p>
+<div class="meta"><span>Faye M. · Local Guide</span><span>Google review</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section section--soft" id="areas">
+<div class="container">
+<div class="area-block">
+<p class="eyebrow">Service area</p>
+<h2>Where we work across Tampa Bay</h2>
+<p class="sec-sub">One dispatch line covers every area below. Not sure about your address? Call (833) 666-1996.</p>
+<div class="area-stats">
+<div><div class="n">190</div><div class="l">towns &amp; neighborhoods</div></div>
+<div><div class="n">24/7</div><div class="l">phone answered</div></div>
+<div><div class="n">5</div><div class="l">luxury brands served</div></div>
+</div>
+<div class="area-pills">
+<span>Tampa</span><span>St. Petersburg</span><span>Clearwater</span><span>Brandon</span><span>Riverview</span>
+<span>Wesley Chapel</span><span>Apollo Beach</span><span>Lutz</span><span>Carrollwood</span><span>South Tampa</span>
+<span>Westchase</span><span>Odessa</span><span>Land O' Lakes</span><span>Valrico</span><span>Largo</span>
+<span>Palm Harbor</span><span>Dunedin</span><span>Oldsmar</span><span>Temple Terrace</span><span>Plant City</span>
+</div>
+</div>
+</div>
+</section>
+
+<section class="cta-band">
+<div class="container">
+<h2>Your kitchen, back to normal.</h2>
+<p>Same-day or next-day visits in most areas. You approve the exact price before any work.</p>
+<div class="cta-actions">
+<a class="btn btn-red btn-lg" href="tel:+18336661996">📞 Call now · (833) 666-1996</a>
+<a class="btn btn-outline btn-lg" href="#contact" style="background:transparent;color:#fff;border-color:#3a3e46">📋 Request a visit</a>
+</div>
+</div>
+</section>
+
+<section class="section" id="contact">
+<div class="container form-wrap">
+<div>
+<p class="eyebrow">Request a visit</p>
+<h2>A dispatcher calls you back.</h2>
+<p class="sec-sub">Phone answered 24/7.</p>
+<div class="map-wrap">
+<iframe src="https://www.google.com/maps?q=Subzero+Appliance+Service+Florida,+501+E+Kennedy+Blvd+Ste+1400,+Tampa,+FL+33602&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Subzero Appliance Service Florida — Tampa, FL"></iframe>
+</div>
+</div>
+<div>
+<form class="visit" action="#" method="post">
+<div><label>Your name</label><input type="text" name="name" placeholder="Jane Smith" required></div>
+<div><label>Phone</label><input type="tel" name="phone" placeholder="(813) 555-0123" pattern="^\(?\d{3}\)?[\s.\-]?\d{3}[\s.\-]?\d{4}$" title="US phone number, e.g. (813) 555-0123" required></div>
+<div><label>Email <span style="font-weight:400;color:var(--muted)">optional</span></label><input type="email" name="email" placeholder="jane@example.com"></div>
+<div><label>Address or city</label><input type="text" name="address" placeholder="e.g. South Tampa, or your street address" required></div>
+<div><label>Appliance</label>
+<select name="appliance">
+<option>Refrigerator</option><option>Range &amp; rangetop</option><option>Wall oven</option>
+<option>Cooktop</option><option>Wine storage</option><option>Freezer</option>
+<option>Ice maker</option><option>Steam oven</option><option>Washer</option><option>Dryer</option>
+<option>Other / not sure</option>
+</select>
+</div>
+<div><label>What's wrong? <span style="font-weight:400;color:var(--muted)">optional</span></label><textarea name="notes" rows="3" placeholder="e.g. Sub-Zero fridge, warm compartment, started yesterday"></textarea></div>
+<button class="btn btn-red btn-lg" type="submit">SEND REQUEST</button>
+<p class="disclaimer">No spam, ever. Your number stays with us. By sending you agree to calls or texts about your request (message &amp; data rates may apply), our <a href="terms.html" style="text-decoration:underline">terms</a> and <a href="privacy.html" style="text-decoration:underline">privacy policy</a>.</p>
+</form>
+<div class="form-success">Thanks — a dispatcher will call you back shortly. If it's urgent, call (833) 666-1996.</div>
+</div>
+</div>
+</section>
+
+<section class="section section--soft" id="faq">
+<div class="container faq-grid">
+<div>
+<p class="eyebrow">FAQ</p>
+<h2>Quick answers</h2>
+<div class="acc-list">
+<details class="acc"><summary><span>Can you come today?</span><span>⌄</span></summary><div class="a">Same-day or next-day visits in most areas, depending on location and schedule. If neither works, we offer the first opening while you're on the line.</div></details>
+<details class="acc"><summary><span>What does it cost?</span><span>⌄</span></summary><div class="a">The diagnostic fee is quoted when you book. After testing you get one exact price for parts and labor — nothing starts until you approve. Go ahead, and the diagnostic fee is credited to the repair.</div></details>
+<details class="acc"><summary><span>Which brands do you repair?</span><span>⌄</span></summary><div class="a">Only Sub-Zero, Wolf, Viking, Miele and Thermador. We don't repair dishwashers, coffee machines or mass-market brands — high-end only.</div></details>
+<details class="acc"><summary><span>Do you use genuine parts?</span><span>⌄</span></summary><div class="a">Yes — genuine OEM parts, each with its supplier's warranty. If a part has to be ordered, you hear the part, the cost and the timing before you commit.</div></details>
+<details class="acc"><summary><span>What should I have ready when I call?</span><span>⌄</span></summary><div class="a">The model and serial number from the rating plate, any fault code exactly as shown, and access details — gate code, service elevator, who will be home.</div></details>
+<details class="acc"><summary><span>What if the same problem comes back?</span><span>⌄</span></summary><div class="a">Call within 90 days of the repair. If the fault we fixed returns, we correct it with no labor charge.</div></details>
+<details class="acc"><summary><span>How do I pay?</span><span>⌄</span></summary><div class="a">Payment is due when the work is done. Accepted payment methods are confirmed when you book.</div></details>
+<details class="acc"><summary><span>Do you do manufacturer warranty repairs?</span><span>⌄</span></summary><div class="a">No — we are an independent company. If your appliance is still under the manufacturer's warranty, contact the manufacturer first.</div></details>
+</div>
+</div>
+<div>
+<div class="side-box"><h4>Local technicians</h4><p>Dispatched across Tampa Bay · HQ Tampa, FL</p></div>
+<div class="side-box"><h4>Hours</h4><p>Phone answered 24/7</p></div>
+<div class="side-box"><h4>Smell gas?</h4><p>Leave home. Call your gas utility or 911 outside.</p></div>
+<div class="side-box"><h4>High-end only</h4><p>Five luxury brands, zero compromises on quality.</p></div>
+</div>
+</div>
+</section>
+
+<footer class="site">
+<div class="container">
+<div class="footer-grid">
+<div>
+<a class="logo" href="index.html" style="color:#fff;margin-bottom:12px;display:flex">
+<span class="mark">+</span>
+<span style="color:#fff">Subzero <span class="brand">Appliance Service</span><small style="color:#8a909c">High-End Appliance Repair · Tampa Bay</small></span>
+</a>
+<p style="color:#9aa0ab">Independent high-end appliance repair · Tampa Bay</p>
+<p style="color:#fff;font-weight:800;font-size:18px">(833) 666-1996</p>
+<p style="color:#9aa0ab;font-size:14px">Phone answered 24/7</p>
+<p style="color:#9aa0ab;font-size:14px">HQ: 501 E Kennedy Blvd Ste 1400, Tampa, FL 33602</p>
+<p style="font-size:14px"><a href="mailto:info@tol-services-appliance.site" style="color:#cbd1db;text-decoration:underline">info@tol-services-appliance.site</a></p>
+</div>
+<div>
+<h4>Luxury brands we repair</h4>
+<ul>
+<li><a href="index.html#brands">Sub-Zero repair</a></li>
+<li><a href="index.html#brands">Wolf repair</a></li>
+<li><a href="index.html#brands">Viking repair</a></li>
+<li><a href="index.html#brands">Miele repair</a></li>
+<li><a href="index.html#brands">Thermador repair</a></li>
+</ul>
+</div>
+<div>
+<h4>Company</h4>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="works.html">Our work</a></li>
+<li><a href="contacts.html">Contacts</a></li>
+<li><a href="warranty.html">Warranty</a></li>
+<li><a href="terms.html">Terms</a></li>
+<li><a href="privacy.html">Privacy</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-legal">
+Independent repair company. Brand names and logos belong to their owners and are used only to identify the appliances we repair.
+</div>
+<div class="footer-bottom">
+<div>© 2026 Subzero Appliance Service Florida · <a href="terms.html" style="text-decoration:underline">Terms</a> · <a href="privacy.html" style="text-decoration:underline">Privacy</a></div>
+</div>
+</div>
+</footer>
+
+<div class="modal-overlay" id="promoModal">
+<div class="modal-box">
+<button class="close" data-close-modal aria-label="Close">×</button>
+<span class="tag">Our promise</span>
+<h3>Backed by a 90-day labor warranty</h3>
+<p>Genuine OEM parts, a specialist in five luxury brands, and one exact price approved before any work begins. That's the standard on every visit.</p>
+<a class="btn btn-red" href="tel:+18336661996">📞 Call (833) 666-1996</a>
+<a class="btn btn-outline" href="#contact" data-close-modal>📋 Request a visit instead</a>
+</div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
