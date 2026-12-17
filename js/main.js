@@ -71,7 +71,13 @@ function sendLead(payload) {
 function pushLeadEvent(formName, phoneRaw, email) {
   window.dataLayer = window.dataLayer || [];
   var digits = (phoneRaw || '').replace(/\D/g, '');
-  var userData = { phone_number: digits ? '+1' + digits : '' };
+  // Normalize to exactly 10 US digits before adding the +1 country code,
+  // so a number already typed with a leading 1 (11 digits) doesn't end up
+  // doubled as +11XXXXXXXXXX.
+  if (digits.length === 11 && digits.charAt(0) === '1') {
+    digits = digits.slice(1);
+  }
+  var userData = { phone_number: digits.length === 10 ? '+1' + digits : '' };
   if (email) userData.email = email;
   window.dataLayer.push({
     event: 'generate_lead',
