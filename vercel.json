@@ -1,0 +1,16 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "subzeroappliance.site" }],
+      "destination": "https://tolservicesappliance.site/$1",
+      "statusCode": 302
+    },
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "www.subzeroappliance.site" }],
+      "destination": "https://tolservicesappliance.site/$1",
+      "statusCode": 302
+    }
+  ]
+}
