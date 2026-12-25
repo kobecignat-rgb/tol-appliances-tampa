@@ -13,7 +13,7 @@ var ATTR_DAYS = 90;
 function captureAttribution() {
   try {
     var params = new URLSearchParams(window.location.search);
-    var keys = ['gclid', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+    var keys = ['gclid', 'gbraid', 'wbraid', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
     var incoming = {};
     var hasAny = false;
     keys.forEach(function (k) {
@@ -31,7 +31,7 @@ function captureAttribution() {
 }
 
 function getAttribution() {
-  var out = { gclid: '', utm_source: '', utm_medium: '', utm_campaign: '', utm_term: '', utm_content: '', landing_page: '' };
+  var out = { gclid: '', gbraid: '', wbraid: '', utm_source: '', utm_medium: '', utm_campaign: '', utm_term: '', utm_content: '', landing_page: '' };
   try {
     var raw = localStorage.getItem(ATTR_KEY);
     if (!raw) return out;
